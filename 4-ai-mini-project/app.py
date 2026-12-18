@@ -1,6 +1,8 @@
 import json
 import os
 import re
+import subprocess
+import sys
 
 import pandas as pd
 import streamlit as st
@@ -54,7 +56,9 @@ Rules:
 # CONSTANTS
 # ---------------------------------------------------------------
 MODEL = "openai/gpt-oss-20b"
-SAMPLE_PATH = "data/event_registrations.csv"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+SAMPLE_PATH = os.path.join(BASE_DIR, "data", "event_registrations.csv")
+GENERATOR_PATH = os.path.join(BASE_DIR, "generate_data.py")
 REQUIRED_COLS = ["reg_id", "event_name", "department", "year_of_study",
                  "registered_on", "attended", "feedback_score"]
 PLACEHOLDERS = ["{name}", "{event}", "{department}"]
@@ -94,6 +98,31 @@ if not API_KEY:
 # ---------------------------------------------------------------
 # HELPER FUNCTIONS
 # ---------------------------------------------------------------
+def ensure_sample_data():
+    """Make sure the sample CSV exists. If it is missing, run generate_data.py.
+    Return (ok, error_message)."""
+    if os.path.exists(SAMPLE_PATH):
+        return True, None
+    if not os.path.exists(GENERATOR_PATH):
+        return False, "generate_data.py was not found, so the sample data cannot be created."
+    try:
+        os.makedirs(os.path.dirname(SAMPLE_PATH), exist_ok=True)
+        result = subprocess.run(
+            [sys.executable, GENERATOR_PATH],
+            cwd=BASE_DIR,
+            capture_output=True,
+            text=True,
+            timeout=60,
+        )
+    except Exception as e:
+        return False, f"Could not run generate_data.py: {e}"
+    if result.returncode != 0:
+        return False, f"generate_data.py failed: {result.stderr.strip()[-300:]}"
+    if not os.path.exists(SAMPLE_PATH):
+        return False, "generate_data.py ran but did not create data/event_registrations.csv."
+    return True, None
+
+
 def ask_groq(prompt):
     """Return (text, error_message). Never raises."""
     try:
@@ -205,8 +234,9 @@ use_sample = st.checkbox("Use sample data")
 uploaded = st.file_uploader("Upload event_registrations.csv", type=["csv"])
 
 if use_sample:
-    if not os.path.exists(SAMPLE_PATH):
-        st.error(f"{SAMPLE_PATH} not found. Run generate_data.py first.")
+    ok, gen_err = ensure_sample_data()
+    if not ok:
+        st.error(gen_err)
         st.stop()
     source = SAMPLE_PATH
 elif uploaded is not None:
