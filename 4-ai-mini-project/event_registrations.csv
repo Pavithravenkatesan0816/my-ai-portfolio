@@ -1,0 +1,177 @@
+reg_id,event_name,department,year_of_study,registered_on,attended,feedback_score
+REG0001,Resume Building Session,MECH,2,2025-08-28,Yes,3
+REG0002,Robotics Demo Day,CIVIL,3,2025-09-12,Yes,4
+REG0003,Alumni Meet,EEE,2,2025-09-26,Yes,4
+REG0004,Robotics Demo Day,ECE,4,2025-09-14,Yes,4
+REG0005,AI Workshop,ECE,3,2025-08-08,Yes,4
+REG0006,Resume Building Session,CSE,2,2025-09-01,No,
+REG0007,Hackathon 2025,IT,1,2025-08-19,Yes,2
+REG0008,Resume Building Session,ECE,3,2025-09-10,No,
+REG0009,Robotics Demo Day,MECH,3,2025-09-13,No,
+REG0010,Hackathon 2025,MECH,1,2025-08-13,Yes,
+REG0011,AI Workshop,ECE,2,2025-07-24,Yes,
+REG0012,Hackathon 2025,EEE,1,2025-08-10,Yes,5
+REG0013,Robotics Demo Day,MECH,4,2025-09-21,Yes,1
+REG0014,Resume Building Session,CIVIL,2,2025-09-02,Yes,3
+REG0015,Cyber Security Talk,CSE,4,2025-10-25,No,
+REG0016,AI Workshop,MECH,4,2025-08-01,Yes,
+REG0017,Cloud Computing Seminar,MECH,4,2025-10-10,Yes,4
+REG0018,Alumni Meet,CIVIL,3,2025-09-27,No,
+REG0019,Hackathon 2025,CSE,2,2025-08-11,Yes,
+REG0020,Resume Building Session,EEE,4,2025-08-23,Yes,4
+REG0021,Alumni Meet,IT,4,2025-09-26,Yes,4
+REG0022,Resume Building Session,CSE,1,2025-08-25,No,
+REG0023,Cyber Security Talk,CSE,4,2025-11-04,No,
+REG0024,Cloud Computing Seminar,IT,2,2025-10-18,No,
+REG0025,Cyber Security Talk,ECE,2,2025-11-05,No,
+REG0026,Alumni Meet,CIVIL,3,2025-09-30,Yes,4
+REG0027,Resume Building Session,EEE,3,2025-09-03,Yes,4
+REG0028,Hackathon 2025,CSE,2,2025-08-11,Yes,3
+REG0029,Robotics Demo Day,IT,3,2025-09-19,Yes,4
+REG0030,Resume Building Session,CSE,2,2025-08-31,Yes,5
+REG0031,Cyber Security Talk,CIVIL,2,2025-10-26,No,
+REG0032,Robotics Demo Day,IT,3,2025-09-10,No,
+REG0033,Cyber Security Talk,MECH,4,2025-10-24,No,
+REG0034,Alumni Meet,ECE,1,2025-10-02,Yes,3
+REG0035,AI Workshop,MECH,2,2025-08-02,Yes,
+REG0036,AI Workshop,IT,4,2025-07-22,Yes,4
+REG0037,Cyber Security Talk,CIVIL,4,2025-11-04,No,
+REG0038,Resume Building Session,ECE,2,2025-09-06,No,
+REG0039,Cloud Computing Seminar,CIVIL,1,2025-10-22,Yes,2
+REG0040,Resume Building Session,EEE,3,2025-09-11,Yes,5
+REG0041,Cyber Security Talk,CIVIL,4,2025-10-31,No,
+REG0042,Resume Building Session,IT,2,2025-09-03,No,
+REG0043,Alumni Meet,IT,2,2025-10-08,Yes,4
+REG0044,Cyber Security Talk,MECH,1,2025-10-21,No,
+REG0045,AI Workshop,IT,3,2025-08-03,Yes,4
+REG0046,AI Workshop,CSE,4,2025-07-23,Yes,4
+REG0047,Resume Building Session,CIVIL,1,2025-08-30,Yes,5
+REG0048,AI Workshop,EEE,1,2025-07-31,No,
+REG0049,Cyber Security Talk,EEE,2,2025-10-29,No,
+REG0050,Cloud Computing Seminar,IT,2,2025-10-11,No,
+REG0051,Resume Building Session,CSE,3,2025-08-31,Yes,3
+REG0052,AI Workshop,CIVIL,2,2025-08-01,Yes,5
+REG0053,Hackathon 2025,CIVIL,3,2025-08-16,Yes,3
+REG0054,Hackathon 2025,MECH,3,2025-08-22,Yes,
+REG0055,Alumni Meet,MECH,2,2025-09-25,Yes,1
+REG0056,Cloud Computing Seminar,MECH,4,2025-10-09,Yes,
+REG0057,Alumni Meet,ECE,1,2025-09-21,No,
+REG0058,Cyber Security Talk,EEE,3,2025-11-07,No,
+REG0059,Hackathon 2025,CSE,4,2025-08-27,Yes,5
+REG0060,Cyber Security Talk,IT,2,2025-10-23,No,
+REG0061,Robotics Demo Day,CSE,2,2025-09-15,No,
+REG0062,Hackathon 2025,IT,1,2025-08-22,Yes,
+REG0063,Hackathon 2025,CIVIL,1,2025-08-24,Yes,3
+REG0064,Cyber Security Talk,MECH,4,2025-10-21,No,
+REG0065,Cloud Computing Seminar,CIVIL,4,2025-10-15,Yes,
+REG0066,AI Workshop,EEE,1,2025-07-22,Yes,5
+REG0067,Cyber Security Talk,MECH,4,2025-10-28,No,
+REG0068,Resume Building Session,IT,3,2025-08-26,Yes,4
+REG0069,Cloud Computing Seminar,EEE,3,2025-10-10,Yes,4
+REG0070,Cyber Security Talk,CSE,4,2025-11-05,No,
+REG0071,Cloud Computing Seminar,IT,1,2025-10-18,Yes,
+REG0072,Robotics Demo Day,CSE,2,2025-09-17,Yes,4
+REG0073,Resume Building Session,CSE,3,2025-09-05,Yes,5
+REG0074,Alumni Meet,EEE,1,2025-10-05,Yes,3
+REG0075,Cloud Computing Seminar,MECH,2,2025-10-09,Yes,
+REG0076,AI Workshop,MECH,3,2025-08-03,Yes,4
+REG0077,AI Workshop,IT,3,2025-08-06,Yes,3
+REG0078,Robotics Demo Day,ECE,2,2025-09-19,Yes,4
+REG0079,AI Workshop,IT,3,2025-07-24,Yes,1
+REG0080,AI Workshop,BIO,2,2025-08-01,Yes,5
+REG0081,Resume Building Session,CSE,4,2025-08-23,Yes,5
+REG0082,Cloud Computing Seminar,EEE,2,2025-10-16,Yes,
+REG0083,Hackathon 2025,IT,2,2025-08-20,No,
+REG0084,AI Workshop,EEE,4,2025-08-07,Yes,5
+REG0085,Cloud Computing Seminar,MECH,2,2025-10-22,Yes,3
+REG0086,Hackathon 2025,EEE,2,2025-08-28,Yes,4
+REG0087,Hackathon 2025,IT,4,2025-08-25,Yes,5
+REG0088,Hackathon 2025,CIVIL,2,2025-08-26,No,
+REG0089,AI Workshop,MECH,3,2025-07-22,Yes,2
+REG0090,Hackathon 2025,CSE,4,2025-08-12,No,
+REG0091,AI Workshop,CSE,1,2025-07-28,Yes,5
+REG0092,Cloud Computing Seminar,EEE,2,2025-10-08,No,
+REG0093,Cloud Computing Seminar,IT,1,2025-10-16,Yes,
+REG0094,Cyber Security Talk,CIVIL,1,2025-10-31,No,
+REG0095,AI Workshop,EEE,1,2025-08-06,Yes,4
+REG0096,Resume Building Session,ECE,3,2025-09-08,Yes,5
+REG0097,Alumni Meet,ECE,1,2025-09-28,No,
+REG0098,Robotics Demo Day,EEE,4,2025-09-21,Yes,4
+REG0099,Cyber Security Talk,MECH,1,2025-11-02,No,
+REG0100,Alumni Meet,IT,4,2025-10-06,No,
+REG0101,AI Workshop,ECE,4,2025-07-28,No,
+REG0102,Resume Building Session,MECH,1,2025-08-25,Yes,4
+REG0103,Cyber Security Talk,MECH,4,2025-10-23,No,
+REG0104,Robotics Demo Day,CIVIL,4,2025-09-16,Yes,3
+REG0105,Hackathon 2025,EEE,2,2025-08-25,No,
+REG0106,Cloud Computing Seminar,ECE,1,2025-10-07,Yes,4
+REG0107,Robotics Demo Day,CSE,1,2025-09-13,Yes,4
+REG0108,Alumni Meet,ECE,4,2025-09-22,No,
+REG0109,Hackathon 2025,EEE,4,2025-08-23,Yes,3
+REG0110,AI Workshop,IT,2,2025-07-31,Yes,
+REG0111,Robotics Demo Day,MECH,4,2025-09-09,Yes,4
+REG0112,AI Workshop,ECE,4,2025-07-30,Yes,5
+REG0113,Resume Building Session,ECE,2,2025-09-11,Yes,4
+REG0114,Alumni Meet,IT,3,2025-09-21,Yes,3
+REG0115,Resume Building Session,CIVIL,2,2025-09-10,Yes,4
+REG0116,Cloud Computing Seminar,CIVIL,1,2025-10-09,Yes,4
+REG0117,Alumni Meet,IT,3,2025-10-10,Yes,2
+REG0118,Robotics Demo Day,CIVIL,4,2025-09-18,No,
+REG0119,Robotics Demo Day,MECH,3,2025-09-20,No,
+REG0120,Hackathon 2025,MECH,4,2025-08-22,Yes,4
+REG0121,Cyber Security Talk,CSE,2,2025-10-22,No,
+REG0122,Resume Building Session,CSE,4,2025-09-04,Yes,4
+REG0123,Alumni Meet,MECH,4,2025-09-23,Yes,4
+REG0124,Cloud Computing Seminar,MECH,2,2025-10-13,No,
+REG0125,Cyber Security Talk,CSE,4,2025-10-22,No,
+REG0126,Hackathon 2025,CSE,1,2025-08-22,Yes,4
+REG0127,Alumni Meet,CSE,1,2025-10-01,No,
+REG0128,AI Workshop,CIVIL,1,2025-07-28,No,
+REG0129,Alumni Meet,CIVIL,2,2025-09-26,Yes,2
+REG0130,Robotics Demo Day,EEE,2,2025-09-14,No,
+REG0131,Resume Building Session,CIVIL,2,2025-09-03,No,
+REG0132,Alumni Meet,EEE,3,2025-09-23,Yes,4
+REG0133,AI Workshop,CSE,2,2025-08-04,No,
+REG0134,Hackathon 2025,CSE,2,2025-08-23,Yes,5
+REG0135,Alumni Meet,CSE,1,2025-09-29,Yes,
+REG0136,Hackathon 2025,ECE,4,2025-08-22,Yes,3
+REG0137,AI Workshop,IT,4,2025-08-02,Yes,5
+REG0138,Cyber Security Talk,CSE,2,2025-10-30,No,
+REG0139,Cloud Computing Seminar,IT,1,2025-10-20,Yes,
+REG0140,Cyber Security Talk,CSE,2,2025-11-02,No,
+REG0141,Alumni Meet,EEE,1,2025-09-29,No,
+REG0142,Hackathon 2025,EEE,2,2025-08-25,No,
+REG0143,Robotics Demo Day,ECE,4,2025-09-07,Yes,1
+REG0144,Cloud Computing Seminar,EEE,3,2025-10-21,Yes,5
+REG0145,Hackathon 2025,EEE,4,2025-08-26,Yes,4
+REG0146,AI Workshop,ECE,1,2025-07-28,No,
+REG0147,Cloud Computing Seminar,ECE,3,2025-10-21,Yes,3
+REG0148,Cyber Security Talk,IT,3,2025-10-25,No,
+REG0149,Cyber Security Talk,MECH,3,2025-10-28,No,
+REG0150,Robotics Demo Day,CSE,4,2025-09-11,No,
+REG0151,Alumni Meet,IT,4,2025-09-25,Yes,2
+REG0152,Robotics Demo Day,CIVIL,4,2025-09-12,Yes,4
+REG0153,AI Workshop,CSE,2,2025-07-23,Yes,4
+REG0154,Alumni Meet,IT,1,2025-10-10,Yes,
+REG0155,Resume Building Session,CSE,4,2025-09-03,Yes,5
+REG0156,Robotics Demo Day,CIVIL,2,2025-09-11,Yes,5
+REG0157,Cloud Computing Seminar,CIVIL,3,2025-10-05,Yes,
+REG0158,Resume Building Session,CSE,2,2025-08-25,Yes,1
+REG0159,Hackathon 2025,CSE,2,2025-08-27,No,
+REG0160,Robotics Demo Day,IT,2,2025-09-24,Yes,5
+REG0161,Alumni Meet,MECH,4,2025-09-26,Yes,5
+REG0162,Robotics Demo Day,CIVIL,4,2025-09-08,Yes,3
+REG0163,Cloud Computing Seminar,ECE,2,2025-10-07,Yes,2
+REG0164,Cloud Computing Seminar,CIVIL,1,2025-10-17,Yes,3
+REG0165,Robotics Demo Day,CSE,4,2025-09-13,No,
+REG0166,Robotics Demo Day,CIVIL,1,2025-09-09,Yes,4
+REG0167,Alumni Meet,CSE,3,2025-10-03,No,
+REG0168,Cloud Computing Seminar,EEE,4,2025-10-15,Yes,3
+REG0169,Alumni Meet,CIVIL,1,2025-09-27,No,
+REG0170,Hackathon 2025,CIVIL,1,2025-08-26,Yes,4
+REG0171,Cloud Computing Seminar,MECH,3,2025-10-10,Yes,5
+REG0172,Cyber Security Talk,IT,3,2025-10-22,No,
+REG0173,Cloud Computing Seminar,EEE,4,2025-10-16,Yes,3
+REG0174,Cyber Security Talk,MECH,4,2025-10-28,No,
+REG0175,Robotics Demo Day,EEE,3,2025-09-23,Yes,5
+REG0176,Resume Building Session,MECH,1,2025-09-08,Yes,3
